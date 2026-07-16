@@ -1,5 +1,3 @@
-Here's a ~150-word standalone HTML block showcasing your movie app (copy-paste into any HTML file):
-
 ```html
 <!doctype html>
 <html lang="en">
